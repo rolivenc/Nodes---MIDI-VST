@@ -1,0 +1,123 @@
+Soundkiller MIDI Generator v0.2 — chords
+section=intro form=random mood=0.35 phrygian=False spread=0.3 style=1.0 complexity=0.6 tension=0.4 bars=8 bpm=150 seed=603316 locks=-
+RANDOM MODE: settings picked per idea (see each entry)
+
+01_SK_Fm_intro  (seed 603316)  form=loop  1 bar/chord  5 notes
+   bars=8 mood=0.68 spread=0.37 style=0.58 complexity=0.82 tension=0.86 phrygian=False
+   C#add9 – Eb – Fm7 – Abmaj7 – C#add9 – Eb – Fm7 – Abmaj7
+   VIadd9 – VII – im7 – IIImaj7 – VIadd9 – VII – im7 – IIImaj7
+   voicing #1: C#2 C#3 Ab3 F4 Eb5
+
+02_SK_Dm_build  (seed 603317)  form=loop  1 bar/chord  4 notes
+   bars=16 mood=0.75 spread=0.58 style=0.58 complexity=0.84 tension=0.9 phrygian=False
+   Dmadd9 – Am7 – Bbmaj9 – Gmadd9 – Dmadd9 – Am7 – Bbmaj9 – Gmadd9 – Dmadd9 – Am7 – Bbmaj9 – Gmadd9 – Dmadd9 – Am7 – Bbmaj9 – A7
+   imadd9 – vm7 – VImaj9 – ivmadd9 – imadd9 – vm7 – VImaj9 – ivmadd9 – imadd9 – vm7 – VImaj9 – ivmadd9 – imadd9 – vm7 – VImaj9 – V7
+   voicing #1: D2 A3 F4 E5
+
+03_SK_Gm_breakdown  (seed 603318)  form=loop  1 bar/chord  6 notes
+   bars=8 mood=0.03 spread=0.53 style=0.82 complexity=0.99 tension=0.25 phrygian=False
+   Gm7 – Ebmaj9 – Gm7 – Ebmaj9 – Gm7 – Ebmaj9 – Gm7 – Ebmaj9
+   im7 – VImaj9 – im7 – VImaj9 – im7 – VImaj9 – im7 – VImaj9
+   voicing #1: G2 G3 D4 Bb4 Bb5 F6
+
+04_SK_Dm_breakdown  (seed 603319)  form=loop  2 bar/chord  3 notes
+   bars=8 mood=0.41 spread=0.72 style=0.92 complexity=0.47 tension=0.68 phrygian=False
+   Fmaj9 – Bbmaj7 – Gm – Bbmaj7
+   IIImaj9 – VImaj7 – iv – VImaj7
+   voicing #1: F2 A3 E5
+
+05_SK_Fm_build  (seed 603320)  form=anchored  0.5 bar/chord  5 notes (doubled bass)
+   bars=4 mood=0.59 spread=0.07 style=0.95 complexity=0.47 tension=0.65 phrygian=False
+   C#maj9 – Fm – C#maj9 – Abadd9 – Eb – C#maj9 – Fm – Eb
+   VImaj9 – i – VImaj9 – IIIadd9 – VII – VImaj9 – i – VII
+   voicing #1: C#2 C#3 F3 C4 Eb4
+
+06_SK_Fm_drop  (seed 603321)  form=loop  0.5 bar/chord  3 notes
+   bars=4 mood=0.44 spread=0.91 style=0.67 complexity=0.44 tension=0.82 phrygian=False
+   Fm – Ab – Fm – C#maj9 – Fm – Ab – Fm – C#maj9
+   i – III – i – VImaj9 – i – III – i – VImaj9
+   voicing #1: F2 C4 Ab4
+
+07_SK_Em_build  (seed 603322)  form=loop  0.5 bar/chord  3 notes
+   bars=8 mood=0.33 spread=0.73 style=0.74 complexity=0.76 tension=0.8 phrygian=False
+   Em – Cadd9 – G – Cadd9 – Em – Cadd9 – G – Cadd9 – Em – Cadd9 – G – Cadd9 – Em – Cadd9 – G – D7sus4
+   i – VIadd9 – III – VIadd9 – i – VIadd9 – III – VIadd9 – i – VIadd9 – III – VIadd9 – i – VIadd9 – III – VII7sus4
+   voicing #1: E2 B3 G4
+
+08_SK_Cm_breakdown  (seed 603323)  form=anchored  1 bar/chord  4 notes
+   bars=8 mood=0.88 spread=0.06 style=0.66 complexity=0.63 tension=0.3 phrygian=False
+   Cm – Ebmaj9 – Abmaj7 – Cm – Abmaj7 – Bb – Cm – Abmaj7
+   i – IIImaj9 – VImaj7 – i – VImaj7 – VII – i – VImaj7
+   voicing #1: C2 C3 G3 Eb4
+
+09_SK_Em_breakdown  (seed 603324)  form=loop  1 bar/chord  4 notes
+   bars=8 mood=0.6 spread=0.4 style=0.83 complexity=0.96 tension=0.67 phrygian=True
+   Fmaj7 – Am7 – Em9 – Cmaj7 – Fmaj7 – Am7 – Em9 – Cmaj7
+   bIImaj7 – ivm7 – im9 – VImaj7 – bIImaj7 – ivm7 – im9 – VImaj7
+   voicing #1: F2 C4 A4 E5
+
+10_SK_Fm_breakdown  (seed 603325)  form=loop  2 bar/chord  4 notes
+   bars=4 mood=0.97 spread=0.63 style=0.64 complexity=0.35 tension=0.6 phrygian=True
+   C#maj7 – Fm
+   VImaj7 – i
+   voicing #1: C#2 Ab3 F4 C5
+
+11_SK_Gm_build  (seed 603326)  form=anchored  0.5 bar/chord  3 notes
+   bars=8 mood=0.98 spread=0.91 style=0.75 complexity=0.52 tension=0.57 phrygian=True
+   Gm – Dm – Gm – Eb – Gm – Fadd9 – Eb – Gm – Dm – Gm – Bbmaj7 – Gm – Bbmaj7 – Eb – Bbmaj7 – Fadd9
+   i – v – i – VI – i – VIIadd9 – VI – i – v – i – IIImaj7 – i – IIImaj7 – VI – IIImaj7 – VIIadd9
+   voicing #1: G2 D4 Bb5
+
+12_SK_Bbm_drop  (seed 603327)  form=anchored  1 bar/chord  4 notes
+   bars=8 mood=0.02 spread=0.7 style=0.61 complexity=0.83 tension=0.42 phrygian=False
+   Ebm9 – C#maj9 – Ebm9 – F#maj7 – Ebm9 – Bbm – Ebm9 – Bbm
+   ivm9 – IIImaj9 – ivm9 – VImaj7 – ivm9 – i – ivm9 – i
+   voicing #1: Eb2 F#3 F4 C#5
+
+13_SK_Bbm_drop  (seed 603328)  form=anchored  1 bar/chord  5 notes
+   bars=8 mood=0.58 spread=0.08 style=0.65 complexity=0.51 tension=0.32 phrygian=True
+   Bbm – F#add9 – B – Bbm – F#add9 – B – Bbm – F#add9
+   i – VIadd9 – bII – i – VIadd9 – bII – i – VIadd9
+   voicing #1: Bb2 Bb3 F4 C#5 C#6
+
+14_SK_Dm_intro  (seed 603329)  form=anchored  1 bar/chord  4 notes
+   bars=8 mood=0.97 spread=0.35 style=0.82 complexity=0.63 tension=0.71 phrygian=False
+   Bbmaj9 – Cadd9 – Fadd9 – Bbmaj9 – Cadd9 – Bbmaj9 – Dm7 – Am7
+   VImaj9 – VIIadd9 – IIIadd9 – VImaj9 – VIIadd9 – VImaj9 – im7 – vm7
+   voicing #1: Bb2 D4 C5 A5
+
+15_SK_Cm_intro  (seed 603330)  form=anchored  1 bar/chord  5 notes
+   bars=8 mood=0.16 spread=0.3 style=0.9 complexity=0.66 tension=0.6 phrygian=False
+   Abmaj9 – Gm – Abmaj9 – Cmadd9 – Abmaj9 – Gm – Abmaj9 – Fm9
+   VImaj9 – v – VImaj9 – imadd9 – VImaj9 – v – VImaj9 – ivm9
+   voicing #1: Ab2 Eb4 C5 Bb5 G6
+
+16_SK_Cm_drop  (seed 603331)  form=anchored  1 bar/chord  5 notes
+   bars=8 mood=0.84 spread=0.24 style=0.9 complexity=0.77 tension=0.53 phrygian=False
+   Ab6 – Gm7 – Ab6 – Bbmaj9 – Cmadd9 – Ab6 – Bbmaj9 – Cmadd9
+   VI6 – vm7 – VI6 – VIImaj9 – imadd9 – VI6 – VIImaj9 – imadd9
+   voicing #1: Ab2 Ab3 Eb4 C5 F5
+
+17_SK_Em_intro  (seed 603332)  form=anchored  1 bar/chord  4 notes
+   bars=8 mood=0.36 spread=0.51 style=0.99 complexity=0.97 tension=0.32 phrygian=False
+   Am9 – Em – Am9 – Cmaj9 – Am9 – Cmaj9 – Am9 – Gadd9
+   ivm9 – i – ivm9 – VImaj9 – ivm9 – VImaj9 – ivm9 – IIIadd9
+   voicing #1: A2 C4 B4 G5
+
+18_SK_Cm_build  (seed 603333)  form=anchored  1 bar/chord  4 notes
+   bars=8 mood=0.16 spread=0.64 style=0.66 complexity=0.97 tension=0.26 phrygian=False
+   Cm7 – Abmaj9 – Fm9 – Cm7 – Gm7 – Abmaj9 – Cm7 – Abmaj9
+   im7 – VImaj9 – ivm9 – im7 – vm7 – VImaj9 – im7 – VImaj9
+   voicing #1: C2 G3 Eb4 Bb4
+
+19_SK_Ebm_build  (seed 603334)  form=anchored  1 bar/chord  3 notes
+   bars=8 mood=0.18 spread=0.91 style=0.78 complexity=0.75 tension=0.14 phrygian=True
+   Bmaj7 – Ebmadd9 – F#add9 – Bmaj7 – Abmadd9 – Ebmadd9 – Bmaj7 – Abmadd9
+   VImaj7 – imadd9 – IIIadd9 – VImaj7 – ivmadd9 – imadd9 – VImaj7 – ivmadd9
+   voicing #1: B2 Eb4 Bb4
+
+20_SK_Gm_intro  (seed 603335)  form=loop  2 bar/chord  5 notes (doubled bass)
+   bars=4 mood=0.98 spread=0.33 style=0.95 complexity=0.36 tension=0.58 phrygian=False
+   Gm – Ebmaj9
+   i – VImaj9
+   voicing #1: G2 G3 G4 D5 Bb5

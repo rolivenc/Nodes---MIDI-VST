@@ -1,0 +1,123 @@
+Soundkiller MIDI Generator v0.1
+section=intro mood=0.35 phrygian=False spread=0.3 style=1.0 complexity=0.6 tension=0.4 bars=8 bpm=150 seed=859986 locks=-
+RANDOM MODE: section/mood/spread/style/complexity/tension/phrygian/bars picked per idea (see each entry)
+
+01_SK_Dm_build  (seed 859986)
+   bars=16 mood=0.27 spread=0.14 style=0.53 complexity=0.41 tension=0.73 phrygian=False
+   Bbadd9(2) – Bbadd9(2) – Dm(2) – D5(2) – Fadd9(4) – Cadd9(4) – Bbadd9(4) – Gm9(4) – C(4) – Fadd9(1) – Am(1) – Ebmaj9(2) – Gm7(2) – Dsus4(2) – Bb(2) – Dm(2) – Bbmaj7(4) – D5(2) – C(2) – Cm9(4) – Dm(4) – A5(4) – Fmaj7(2) – Bbmaj7(2)
+   VIadd9 – VIadd9 – i – i5 – IIIadd9 – VIIadd9 – VIadd9 – ivm9 – VII – IIIadd9 – v – bIImaj9 – ivm7 – isus4 – VI – i – VImaj7 – i5 – VII – viim9 – i – v5 – IIImaj7 – VImaj7
+   voicing #1: Bb2 Bb3 C4 D5  | arp dotted 1/8 up 1.73 oct
+
+02_SK_Bbm_build  (seed 859987)
+   bars=8 mood=0.45 spread=0.62 style=0.57 complexity=0.91 tension=0.13 phrygian=False
+   F#(2) – Bbmadd9(2) – F#maj9(1) – Ebm7(1) – Bbm(2) – C#maj9(2) – F#(2) – Bb5(4) – C#add9(4) – Ebm7(2) – C#maj9(1) – F#5(1) – F#sus2(2) – C#maj7(2) – F5(2) – Ebm9(2)
+   VI – imadd9 – VImaj9 – ivm7 – i – IIImaj9 – VI – i5 – IIIadd9 – ivm7 – IIImaj9 – VI5 – VIsus2 – IIImaj7 – v5 – ivm9
+   voicing #1: F#2 F#4 C#5 Bb5  | arp 1/8 three 1.75 oct
+
+03_SK_Em_drop  (seed 859988)
+   bars=16 mood=0.51 spread=0.63 style=0.98 complexity=0.81 tension=0.65 phrygian=False
+   Am9(4) – Gmaj9(2) – Em9(2) – Cmaj7(2) – Gmaj9(2) – Cadd9(2) – Gmaj9(2) – Am9(2) – Cmaj9(2) – Em7(2) – Cmaj7(2) – Am9(2) – Em9(2) – Em(4) – Gmaj9(4) – Cmaj9(2) – C(2) – Em(4) – Cadd9(2) – Emadd9(2) – G(2) – Cmaj9(2) – Dm7(2) – Cadd9(2) – Gadd9(4) – Cmaj7(4)
+   ivm9 – IIImaj9 – im9 – VImaj7 – IIImaj9 – VIadd9 – IIImaj9 – ivm9 – VImaj9 – im7 – VImaj7 – ivm9 – im9 – i – IIImaj9 – VImaj9 – VI – i – VIadd9 – imadd9 – III – VImaj9 – viim7 – VIadd9 – IIIadd9 – VImaj7
+   voicing #1: A2 C4 G4 B5  | arp 1/16 three 1.99 oct
+
+04_SK_Em_drop  (seed 859989)
+   bars=16 mood=0.59 spread=0.93 style=0.96 complexity=0.86 tension=0.9 phrygian=False
+   Emadd9(4) – Cmaj7(2) – Gmaj9(2) – D7sus4(4) – Cmaj7(2) – Cadd9(1) – Dadd9(1) – Cmaj9(4) – Em9(2) – Bm7(2) – Cmaj7(2) – Bm7(2) – Cmaj7(2) – Emadd9(2) – Cadd9(4) – Am9(4) – Cmaj7(4) – Em7(4) – Am7(4) – Em9(2) – Dadd9(1) – Em9(1) – Bm7(4) – Cadd9(4)
+   imadd9 – VImaj7 – IIImaj9 – VII7sus4 – VImaj7 – VIadd9 – VIIadd9 – VImaj9 – im9 – vm7 – VImaj7 – vm7 – VImaj7 – imadd9 – VIadd9 – ivm9 – VImaj7 – im7 – ivm7 – im9 – VIIadd9 – im9 – vm7 – VIadd9
+   voicing #1: E2 G3 F#4  | arp 1/8 up 1.98 oct
+
+05_SK_Ebm_drop  (seed 859990)
+   bars=4 mood=0.64 spread=0.67 style=0.66 complexity=0.71 tension=0.44 phrygian=False
+   Ebm9(2) – Eb5(2) – Bbm(4) – B(4) – C#7sus4(4)
+   im9 – i5 – v – VI – VII7sus4
+   voicing #1: Eb2 C#4 F#4  | arp 1/16 zigzag 1.8 oct
+
+06_SK_Ebm_intro  (seed 859991)
+   bars=8 mood=0.75 spread=0.3 style=0.67 complexity=0.77 tension=0.5 phrygian=True
+   F#maj9(8) – Emaj7(4) – F#add9(4) – Bsus2(4) – C#(4) – Abm7(8)
+   IIImaj9 – bIImaj7 – IIIadd9 – VIsus2 – VII – ivm7
+   voicing #1: F#2 Bb3 F4  | arp 1/16 three 1.81 oct
+
+07_SK_Fm_breakdown  (seed 859992)
+   bars=8 mood=0.53 spread=0.43 style=0.8 complexity=0.53 tension=0.24 phrygian=False
+   C#maj7(4) – Eb(4) – C#maj7(4) – Fmadd9(4) – Abmaj7(4) – C#maj9(4) – Eb(8)
+   VImaj7 – VII – VImaj7 – imadd9 – IIImaj7 – VImaj9 – VII
+   voicing #1: C#2 C#3 Ab3 F4 C5  | arp 1/16 updown 1.88 oct
+
+08_SK_Fm_build  (seed 859993)
+   bars=4 mood=0.9 spread=0.81 style=0.52 complexity=0.57 tension=0.29 phrygian=False
+   Fm(4) – C#add9(4) – Fm9(4) – Cm7(2) – Abadd9(2)
+   i – VIadd9 – im9 – vm7 – IIIadd9
+   voicing #1: F2 F3 C4 Ab4  | arp 1/4 three 1.72 oct
+
+09_SK_Fm_drop  (seed 859994)
+   bars=16 mood=0.07 spread=0.27 style=0.68 complexity=0.46 tension=0.64 phrygian=False
+   Fm(4) – Abmaj7(2) – Bb7sus4(2) – Fm(4) – Cm7(4) – Cm(2) – Bbm9(2) – Cm7(4) – Cm7(4) – Bbmadd9(4) – Abmaj9(4) – C#sus2(4) – Eb(4) – Fm(2) – C#5(2) – Fm7(2) – Cm7(2) – C#maj7(4) – F5(4) – Bbm7(2) – C#5(2)
+   i – IIImaj7 – iv7sus4 – i – vm7 – v – ivm9 – vm7 – vm7 – ivmadd9 – IIImaj9 – VIsus2 – VII – i – VI5 – im7 – vm7 – VImaj7 – i5 – ivm7 – VI5
+   voicing #1: F2 F3 C4 Ab4  | arp 1/8 zigzag 1.81 oct
+
+10_SK_Gm_drop  (seed 859995)
+   bars=8 mood=0.31 spread=0.11 style=0.8 complexity=0.67 tension=0.64 phrygian=False
+   Gm7(4) – Eb(4) – Ebmaj9(4) – Gm9(4) – C7sus4(2) – Ebmaj7(2) – Gm9(4) – F7sus4(4) – Gm7(2) – Bb5(2)
+   im7 – VI – VImaj9 – im9 – iv7sus4 – VImaj7 – im9 – VII7sus4 – im7 – III5
+   voicing #1: G2 G3 Bb3 F4  | arp 1/16 zigzag 1.88 oct
+
+11_SK_Em_drop  (seed 859996)
+   bars=4 mood=0.9 spread=0.08 style=0.57 complexity=0.9 tension=0.58 phrygian=False
+   Cadd9(4) – Cadd9(2) – Amadd9(2) – Cadd9(4) – Dadd9(2) – Cmaj9(2)
+   VIadd9 – VIadd9 – ivmadd9 – VIadd9 – VIIadd9 – VImaj9
+   voicing #1: C3 C4 D4 G4 E5  | arp 1/8 updown 1.75 oct
+
+12_SK_Ebm_intro  (seed 859997)
+   bars=8 mood=0.29 spread=0.78 style=0.82 complexity=0.61 tension=0.42 phrygian=False
+   Ab7sus4(4) – F#maj7(4) – Bmaj9(8) – F#7(4) – Bmaj9(2) – Ebm(2) – Badd9(8)
+   iv7sus4 – IIImaj7 – VImaj9 – III7 – VImaj9 – i – VIadd9
+   voicing #1: Ab2 Eb4 C#5 F#5  | arp 1/16 zigzag 1.9 oct
+
+13_SK_Em_intro  (seed 859998)
+   bars=8 mood=0.52 spread=0.03 style=0.78 complexity=0.97 tension=0.21 phrygian=False
+   C(2) – Cadd9(2) – Dmaj9(4) – Dm9(8) – Cmaj9(4) – Em7(4) – Em(4) – D(4)
+   VI – VIadd9 – VIImaj9 – viim9 – VImaj9 – im7 – i – VII
+   voicing #1: C2 E3 G3 C4 E4  | arp 1/8T updown 1.87 oct
+
+14_SK_Fm_drop  (seed 859999)
+   bars=4 mood=0.92 spread=0.93 style=0.95 complexity=0.35 tension=0.39 phrygian=False
+   C#add9(4) – Eb(4) – Abadd9(4) – C#maj9(2) – Abmaj9(2)
+   VIadd9 – VII – IIIadd9 – VImaj9 – IIImaj9
+   voicing #1: C#2 Ab3 F4 Eb5  | arp 1/16 zigzag 1.97 oct
+
+15_SK_Em_build  (seed 860000)
+   bars=16 mood=0.23 spread=0.44 style=0.75 complexity=0.94 tension=0.56 phrygian=False
+   Em9(4) – Bm7(4) – Cmaj9(2) – E5(2) – A7sus4(4) – Cmaj9(2) – Emadd9(2) – Gmaj9(4) – Bm7(1) – Am9(1) – Cmaj9(2) – A5(2) – E5(2) – Gmaj7(4) – C(4) – D(4) – Cadd9(2) – Amadd9(2) – Gmaj9(4) – Fmaj9(4) – D(4) – Em(2) – D7sus4(2)
+   im9 – vm7 – VImaj9 – i5 – iv7sus4 – VImaj9 – imadd9 – IIImaj9 – vm7 – ivm9 – VImaj9 – iv5 – i5 – IIImaj7 – VI – VII – VIadd9 – ivmadd9 – IIImaj9 – bIImaj9 – VII – i – VII7sus4
+   voicing #1: E2 G3 D4 F#5  | arp 1/4 three 1.85 oct
+
+16_SK_Em_intro  (seed 860001)
+   bars=8 mood=0.62 spread=0.85 style=0.82 complexity=0.64 tension=0.42 phrygian=False
+   Fmaj7(8) – G5(4) – Cmaj7(4) – Am9(4) – Am9(4) – Em(4) – Bm7(4)
+   bIImaj7 – III5 – VImaj7 – ivm9 – ivm9 – i – vm7
+   voicing #1: F2 C4 A4 E5  | arp 1/8 updown 1.9 oct
+
+17_SK_Ebm_build  (seed 860002)
+   bars=4 mood=0.71 spread=0.49 style=0.54 complexity=0.8 tension=0.23 phrygian=False
+   Ebm(2) – Bmaj7(2) – Ebm(2) – Bmaj7(2) – Ebm(4) – Bmaj7(2) – Ebm(2)
+   i – VImaj7 – i – VImaj7 – i – VImaj7 – i
+   voicing #1: Eb2 Eb3 Bb3 F#4 F#5  | arp 1/8 zigzag 1.73 oct
+
+18_SK_Em_breakdown  (seed 860003)
+   bars=4 mood=0.4 spread=0.62 style=0.76 complexity=0.47 tension=0.6 phrygian=True
+   Dm9(4) – C(2) – Fsus2(2) – Gmaj9(8)
+   viim9 – VI – bIIsus2 – IIImaj9
+   voicing #1: D2 F3 C4 E5  | arp 1/16 up 1.86 oct
+
+19_SK_Em_drop  (seed 860004)
+   bars=8 mood=0.94 spread=0.22 style=0.86 complexity=0.63 tension=0.52 phrygian=True
+   Emadd9(2) – D(2) – Fmaj7(2) – D(2) – G7(2) – D(2) – Cmaj9(4) – Em7(2) – D(2) – D(4) – Fsus4(2) – Fmaj9(2) – Gmaj9(2) – Cadd9(2)
+   imadd9 – VII – bIImaj7 – VII – III7 – VII – VImaj9 – im7 – VII – VII – bIIsus4 – bIImaj9 – IIImaj9 – VIadd9
+   voicing #1: E2 B3 G4 F#5  | arp 1/16 zigzag 1.92 oct
+
+20_SK_Ebm_build  (seed 860005)
+   bars=16 mood=0.4 spread=0.57 style=0.71 complexity=0.8 tension=0.53 phrygian=True
+   C#(4) – Ebm9(2) – C#(2) – Ebm9(4) – C#(4) – Ebm9(1) – C#(1) – Ebm9(2) – C#(4) – Ebm9(4) – C#(4) – Ebm9(4) – C#(2) – Ebm9(2) – C#(4) – Ebm9(4) – C#(4) – Ebm9(4) – C#(2) – Ebm9(1) – C#(1) – Ebm9(2) – C#(2)
+   VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII – im9 – VII
+   voicing #1: C#2 C#3 Ab3 Ab4 F5 F6  | arp 1/16 zigzag 1.83 oct

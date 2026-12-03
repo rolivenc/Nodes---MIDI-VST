@@ -1,0 +1,182 @@
+Soundkiller MIDI Generator v0.1
+section=intro mood=0.35 phrygian=False spread=0.3 style=1.0 complexity=0.6 tension=0.4 bars=8 bpm=150 seed=903094 locks=-
+
+01_SK_Cm_intro  (seed 903094)
+   Ebmaj9(4) – Cmadd9(4) – Bb(4) – Ebadd9(4) – Absus2(8) – Gm7(4) – Cm9(4)
+   IIImaj9 – imadd9 – VII – IIIadd9 – VIsus2 – vm7 – im9
+   voicing #1: Eb2 F3 Bb3 D5 G5  | arp 1/16 up 2.0 oct
+01_GENRE_Cm_intro  (seed 903094)
+   Cm(4) – Cm7(4) – Bb(4) – Cm(4) – Absus2(8) – Bb(4) – Cm9(4)
+   i – im7 – VII – i – VIsus2 – VII – im9
+   voicing #1: C3 Eb4 G4 Eb5 C6  | arp 1/8 up 1.42 oct
+
+02_SK_Em_intro  (seed 903095)
+   C(4) – Cmaj7(4) – Em7(4) – Cadd9(4) – Em(4) – Gmaj9(2) – Am(2) – Em7(4) – Dadd9(4)
+   VI – VImaj7 – im7 – VIadd9 – i – IIImaj9 – iv – im7 – VIIadd9
+   voicing #1: C2 C3 G3 E4  | arp 1/16 updown 2.0 oct
+02_GENRE_Em_intro  (seed 903095)
+   C(4) – D(4) – Em(4) – Cmaj9(4) – Em(4) – Gmaj7(2) – Am(2) – G(4) – D6(4)
+   VI – VII – i – VImaj9 – i – IIImaj7 – iv – III – VII6
+   voicing #1: C3 C4 G4 E5  | arp dotted 1/8 zigzag 1.42 oct
+
+03_SK_Dm_intro  (seed 903096)
+   Ebsus4(8) – Bbmaj9(2) – Ebsus4(2) – Gm9(4) – Bb(8) – Dm9(4) – Bb(4)
+   bIIsus4 – VImaj9 – bIIsus4 – ivm9 – VI – im9 – VI
+   voicing #1: Eb2 Bb3 Ab4 Eb5 Ab5  | arp 1/8 three 2.0 oct
+03_GENRE_Dm_intro  (seed 903096)
+   Dmadd9(8) – C6(2) – Dmadd9(2) – Am7(4) – C(8) – Dmadd9(4) – Bb(4)
+   imadd9 – VII6 – imadd9 – vm7 – VII – imadd9 – VI
+   voicing #1: D2 D3 A3 F4 E5  | arp 1/8 up 1.42 oct
+
+04_SK_Em_intro  (seed 903097)
+   Em(8) – B7(4) – Em(4) – Em(4) – Cmaj9(2) – Fmaj9(2) – Gadd9(4) – Cmaj7(4)
+   i – V7 – i – i – VImaj9 – bIImaj9 – IIIadd9 – VImaj7
+   voicing #1: E2 E3 B3 G4 G5  | arp 1/16 zigzag 2.0 oct
+04_GENRE_Em_intro  (seed 903097)
+   Em(8) – Csus2(4) – Am7(4) – Em(4) – Cmaj7(2) – Gmaj7(2) – Em(4) – C(4)
+   i – VIsus2 – ivm7 – i – VImaj7 – IIImaj7 – i – VI
+   voicing #1: E2 G3 B3 G4 E5  | arp 1/8 zigzag 1.42 oct
+
+05_SK_Fm_intro  (seed 903098)
+   Fm(8) – Bbm9(8) – Abmaj9(2) – C#maj9(2) – F5(4) – Cm7(2) – Bbmadd9(2) – Fm9(2) – C#sus2(2)
+   i – ivm9 – IIImaj9 – VImaj9 – i5 – vm7 – ivmadd9 – im9 – VIsus2
+   voicing #1: F2 F3 C4 Ab4  | arp 1/16 zigzag 2.0 oct
+05_GENRE_Fm_intro  (seed 903098)
+   Fm(8) – Bbm9(8) – Cm(2) – C#maj7(2) – Ab5(4) – C#maj7(2) – Abmaj9(2) – Fm9(2) – C#sus2(2)
+   i – ivm9 – v – VImaj7 – III5 – VImaj7 – IIImaj9 – im9 – VIsus2
+   voicing #1: F2 F3 C4 Ab4  | arp 1/8 updown 1.42 oct
+
+06_SK_Gm_intro  (seed 903099)
+   Gm7(4) – Eb5(4) – G5(8) – Dm9(4) – Ebmaj7(4) – G5(4) – Cm(4)
+   im7 – VI5 – i5 – vm9 – VImaj7 – i5 – iv
+   voicing #1: G2 Bb3 D4 F4  | arp 1/16 updown 2.0 oct
+06_GENRE_Gm_intro  (seed 903099)
+   Gm(4) – Ebadd9(4) – G5(8) – Eb(4) – F(4) – G5(4) – Cm(4)
+   i – VIadd9 – i5 – VI – VII – i5 – iv
+   voicing #1: G2 Bb3 G4 D5  | arp 1/8 updown 1.42 oct
+
+07_SK_Fm_intro  (seed 903100)
+   Abmaj9(2) – C#maj7(2) – Cm(4) – Fm9(4) – Abmaj7(4) – Fmadd9(4) – Bbm7(4) – C#maj7(4) – Fm(4)
+   IIImaj9 – VImaj7 – v – im9 – IIImaj7 – imadd9 – ivm7 – VImaj7 – i
+   voicing #1: Ab2 Bb3 Eb4 G4 C5  | arp 1/16 updown 2.0 oct
+07_GENRE_Fm_intro  (seed 903100)
+   Fm(2) – C#maj7(2) – Ebadd9(4) – Fmadd9(4) – Bbm9(4) – Fm7(4) – Bbm7(4) – C#(4) – Fm(4)
+   i – VImaj7 – VIIadd9 – imadd9 – ivm9 – im7 – ivm7 – VI – i
+   voicing #1: F2 Ab3 Ab4 C5 F5  | arp 1/8 up 1.42 oct
+
+08_SK_Bbm_intro  (seed 903101)
+   Bbm(2) – Eb5(2) – F#maj9(4) – Abm9(2) – Bbmadd9(2) – C#add9(4) – Ebm7(8) – C#7(4) – F#maj9(4)
+   i – iv5 – VImaj9 – viim9 – imadd9 – IIIadd9 – ivm7 – III7 – VImaj9
+   voicing #1: Bb2 F4 C#5  | arp 1/16 zigzag 2.0 oct
+08_GENRE_Bbm_intro  (seed 903101)
+   Bbm(2) – Eb5(2) – F#maj7(4) – Ab(2) – Bbm7(2) – C#maj9(4) – Ebm(8) – C#(4) – F#maj7(4)
+   i – iv5 – VImaj7 – VII – im7 – IIImaj9 – iv – III – VImaj7
+   voicing #1: Bb2 F4 C#5  | arp 1/16 zigzag 1.42 oct
+
+09_SK_Bbm_intro  (seed 903102)
+   C#maj7(8) – F#add9(8) – C#maj7(2) – F#add9(2) – C#maj7(4) – F#add9(8)
+   IIImaj7 – VIadd9 – IIImaj7 – VIadd9 – IIImaj7 – VIadd9
+   voicing #1: C#2 Ab3 F4 C5  | arp 1/16 updown 2.0 oct
+09_GENRE_Bbm_intro  (seed 903102)
+   Bb5(8) – C#(8) – B(2) – Ebm9(2) – F#add9(4) – Ab6(8)
+   i5 – III – bII – ivm9 – VIadd9 – VII6
+   voicing #1: Bb2 Bb3 F4  | arp 1/8 zigzag 1.42 oct
+
+10_SK_Fm_intro  (seed 903103)
+   Fm7(8) – Bbm9(8) – C#maj9(4) – F5(4) – Cm(4) – Ebadd9(4)
+   im7 – ivm9 – VImaj9 – i5 – v – VIIadd9
+   voicing #1: F2 F3 Ab3 Eb4  | arp 1/16 three 2.0 oct
+10_GENRE_Fm_intro  (seed 903103)
+   Fm(8) – Bbm9(8) – C#maj9(4) – F5(4) – C#6(4) – Ebmadd9(4)
+   i – ivm9 – VImaj9 – i5 – VI6 – viimadd9
+   voicing #1: F2 F3 C4 Ab4  | arp 1/8 three 1.42 oct
+
+11_SK_Gm_intro  (seed 903104)
+   Gm(8) – D5(8) – Gm(4) – D5(4) – Gm(4) – D5(4)
+   i – v5 – i – v5 – i – v5
+   voicing #1: G2 G3 Bb3 D4 Bb4  | arp 1/8T zigzag 2.0 oct
+11_GENRE_Gm_intro  (seed 903104)
+   Ebmaj7(8) – Gm(8) – Ebmaj9(4) – Fadd9(4) – Gm(4) – Dm7(4)
+   VImaj7 – i – VImaj9 – VIIadd9 – i – vm7
+   voicing #1: Eb2 Eb3 Bb3 D4 G4  | arp 1/8 up 1.42 oct
+
+12_SK_Cm_intro  (seed 903105)
+   Cm(4) – Abadd9(4) – Cm(4) – Fm9(2) – Eb(2) – C5(4) – Gm7(4) – Abmaj9(4) – Fm9(4)
+   i – VIadd9 – i – ivm9 – III – i5 – vm7 – VImaj9 – ivm9
+   voicing #1: C2 C3 G3 Eb4  | arp 1/8 updown 2.0 oct
+12_GENRE_Cm_intro  (seed 903105)
+   Cm(4) – Abadd9(4) – Cm(4) – Fm9(2) – Gsus4(2) – C5(4) – Ab(4) – Fm7(4) – Ab(4)
+   i – VIadd9 – i – ivm9 – vsus4 – i5 – VI – ivm7 – VI
+   voicing #1: C3 C4 Eb4 G4  | arp 1/8 zigzag 1.42 oct
+
+13_SK_Dm_intro  (seed 903106)
+   Bbadd9(8) – Gm9(8) – Bbadd9(4) – Gm9(4) – Bbadd9(8)
+   VIadd9 – ivm9 – VIadd9 – ivm9 – VIadd9
+   voicing #1: Bb2 D4 C5  | arp 1/16 zigzag 2.0 oct
+13_GENRE_Dm_intro  (seed 903106)
+   Dm(8) – Gm9(8) – Cadd9(4) – Dm7(4) – Gm7(8)
+   i – ivm9 – VIIadd9 – im7 – ivm7
+   voicing #1: D2 D3 A3 F4  | arp 1/8 updown 1.42 oct
+
+14_SK_Dm_intro  (seed 903107)
+   Fmaj7(4) – Gm(4) – Fmaj7(4) – Gm(4) – Fmaj7(4) – Gm(4) – Fmaj7(4) – Gm(4)
+   IIImaj7 – iv – IIImaj7 – iv – IIImaj7 – iv – IIImaj7 – iv
+   voicing #1: F2 F3 A3 E4  | arp 1/16 updown 2.0 oct
+14_GENRE_Dm_intro  (seed 903107)
+   Dm(4) – Bbmaj7(4) – Fsus2(4) – C(4) – Dsus2(4) – C(4) – Am7(4) – Fadd9(4)
+   i – VImaj7 – IIIsus2 – VII – isus2 – VII – vm7 – IIIadd9
+   voicing #1: D2 D3 A3 F4  | arp 1/16 updown 1.42 oct
+
+15_SK_Fm_intro  (seed 903108)
+   Fm9(8) – Abmaj9(4) – C#maj7(4) – Fm(4) – Eb(4) – Bbm7(4) – Fsus4(4)
+   im9 – IIImaj9 – VImaj7 – i – VII – ivm7 – isus4
+   voicing #1: F2 Ab3 Eb4 G4  | arp 1/16 zigzag 2.0 oct
+15_GENRE_Fm_intro  (seed 903108)
+   Fsus2(8) – Abmaj9(4) – C#maj7(4) – Abadd9(4) – Eb(4) – Abmaj9(4) – Absus2(4)
+   isus2 – IIImaj9 – VImaj7 – IIIadd9 – VII – IIImaj9 – IIIsus2
+   voicing #1: F2 G3 C4 F4  | arp 1/8 up 1.42 oct
+
+16_SK_Bbm_intro  (seed 903109)
+   Bbmadd9(8) – F7sus4(4) – Bbm9(4) – Fm7(4) – Bbm(4) – C#maj9(4) – F#5(4)
+   imadd9 – v7sus4 – im9 – vm7 – i – IIImaj9 – VI5
+   voicing #1: Bb1 F3 C#4 C5  | arp 1/16 up 2.0 oct
+16_GENRE_Bbm_intro  (seed 903109)
+   Bbm7(8) – Fsus4(4) – Bbm9(4) – Fm(4) – Bbm(4) – C#maj9(4) – Ab5(4)
+   im7 – vsus4 – im9 – v – i – IIImaj9 – VII5
+   voicing #1: Bb2 C#4 Ab4 F5  | arp 1/16 up 1.42 oct
+
+17_SK_Ebm_intro  (seed 903110)
+   B5(4) – F#(4) – Bmaj7(4) – Ebmadd9(4) – Bbm7(4) – Bmaj9(4) – F#maj9(4) – Abm9(4)
+   VI5 – III – VImaj7 – imadd9 – vm7 – VImaj9 – IIImaj9 – ivm9
+   voicing #1: B1 B2 B3 F#4  | arp 1/16 three 2.0 oct
+17_GENRE_Ebm_intro  (seed 903110)
+   Badd9(4) – F#(4) – Bmaj7(4) – Ebm7(4) – Bbm7(4) – Bmaj7(4) – Abmadd9(4) – F#(4)
+   VIadd9 – III – VImaj7 – im7 – vm7 – VImaj7 – ivmadd9 – III
+   voicing #1: B2 B3 Eb4 C#5  | arp 1/8 zigzag 1.42 oct
+
+18_SK_Ebm_intro  (seed 903111)
+   Ebm(4) – F#(2) – C#(2) – Ebm(4) – Bbm7(4) – Esus2(4) – Bbm7(4) – Bmaj7(8)
+   i – III – VII – i – vm7 – bIIsus2 – vm7 – VImaj7
+   voicing #1: Eb2 Bb3 F#4  | arp 1/8T updown 2.0 oct
+18_GENRE_Ebm_intro  (seed 903111)
+   Ebm(4) – Abm9(2) – C#dim(2) – Ebm(4) – Bbm(4) – F#(4) – C#(4) – Abm7(8)
+   i – ivm9 – viidim – i – v – III – VII – ivm7
+   voicing #1: Eb2 Bb3 F#4  | arp 1/8 updown 1.42 oct
+
+19_SK_Em_intro  (seed 903112)
+   Cmaj7(4) – D(4) – Cmaj9(4) – D(4) – G(4) – Bm(4) – G(4) – C5(4)
+   VImaj7 – VII – VImaj9 – VII – III – v – III – VI5
+   voicing #1: C2 C3 B3 E4  | arp 1/16 three 2.0 oct
+19_GENRE_Em_intro  (seed 903112)
+   C(4) – D(4) – Bm(4) – D(4) – Gsus2(4) – Cmaj9(4) – Gsus2(4) – D5(4)
+   VI – VII – v – VII – IIIsus2 – VImaj9 – IIIsus2 – VII5
+   voicing #1: C3 C4 G4 E5  | arp 1/8 up 1.42 oct
+
+20_SK_Fm_intro  (seed 903113)
+   Fmadd9(8) – Ab5(4) – Cm7(4) – Fm(4) – C#maj9(4) – C#maj7(4) – Fmadd9(4)
+   imadd9 – III5 – vm7 – i – VImaj9 – VImaj7 – imadd9
+   voicing #1: F2 F3 C4 Ab4 G5  | arp 1/16 zigzag 2.0 oct
+20_GENRE_Fm_intro  (seed 903113)
+   Fm7(8) – Abadd9(4) – C#maj7(4) – Abmaj9(4) – C#maj7(4) – Eb(4) – Fm7(4)
+   im7 – IIIadd9 – VImaj7 – IIImaj9 – VImaj7 – VII – im7
+   voicing #1: F2 F3 C4 Ab4 Eb5  | arp 1/8 zigzag 1.42 oct

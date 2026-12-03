@@ -1,0 +1,365 @@
+{
+  "name": "Soundkiller \u2013 Melodic Dubstep (v0.1, learned from 107 reference MIDI files)",
+  "tempo": {
+    "default_bpm": 150,
+    "common": [
+      150,
+      140
+    ]
+  },
+  "key": {
+    "mode_weights": {
+      "minor": 0.79,
+      "major": 0.21
+    },
+    "favorite_tonics": [
+      "F",
+      "Eb",
+      "C",
+      "Bb",
+      "E",
+      "D",
+      "G",
+      "Ab"
+    ]
+  },
+  "progression": {
+    "start_weights": {
+      "i": 0.439,
+      "VI": 0.243,
+      "iv": 0.112,
+      "III": 0.065,
+      "bII": 0.047,
+      "vi": 0.019,
+      "v": 0.009,
+      "II": 0.009,
+      "V": 0.009,
+      "vii": 0.009,
+      "iii": 0.009,
+      "#IV": 0.009,
+      "VII": 0.009,
+      "I": 0.009
+    },
+    "transitions": {
+      "i": {
+        "VI": 0.247,
+        "III": 0.213,
+        "v": 0.172,
+        "i": 0.122,
+        "VII": 0.111,
+        "iv": 0.098,
+        "V": 0.03,
+        "bII": 0.003,
+        "vii": 0.003
+      },
+      "bII": {
+        "III": 0.44,
+        "iv": 0.28,
+        "i": 0.04,
+        "bII": 0.04,
+        "v": 0.04,
+        "VI": 0.04,
+        "VII": 0.04,
+        "vii": 0.04,
+        "V": 0.04
+      },
+      "III": {
+        "VI": 0.313,
+        "v": 0.166,
+        "iv": 0.153,
+        "i": 0.129,
+        "III": 0.092,
+        "VII": 0.092,
+        "bII": 0.043,
+        "vii": 0.006,
+        "V": 0.006
+      },
+      "iv": {
+        "i": 0.328,
+        "VI": 0.256,
+        "III": 0.208,
+        "VII": 0.101,
+        "iv": 0.077,
+        "bII": 0.006,
+        "v": 0.006,
+        "vii": 0.006,
+        "V": 0.006,
+        "I": 0.006
+      },
+      "v": {
+        "VI": 0.43,
+        "i": 0.307,
+        "iv": 0.167,
+        "v": 0.052,
+        "bII": 0.009,
+        "III": 0.009,
+        "VII": 0.009,
+        "vii": 0.009,
+        "V": 0.009
+      },
+      "VI": {
+        "i": 0.314,
+        "iv": 0.234,
+        "III": 0.105,
+        "VII": 0.105,
+        "VI": 0.084,
+        "v": 0.076,
+        "vii": 0.047,
+        "bII": 0.032,
+        "V": 0.004
+      },
+      "VII": {
+        "i": 0.263,
+        "VI": 0.218,
+        "III": 0.195,
+        "iv": 0.103,
+        "vii": 0.103,
+        "VII": 0.084,
+        "bII": 0.011,
+        "v": 0.011,
+        "V": 0.011
+      },
+      "vii": {
+        "VI": 0.652,
+        "i": 0.043,
+        "bII": 0.043,
+        "III": 0.043,
+        "iv": 0.043,
+        "v": 0.043,
+        "VII": 0.043,
+        "vii": 0.043,
+        "V": 0.043
+      },
+      "V": {
+        "i": 0.1,
+        "bII": 0.1,
+        "III": 0.1,
+        "iv": 0.1,
+        "v": 0.1,
+        "VI": 0.1,
+        "VII": 0.1,
+        "vii": 0.1,
+        "V": 0.1,
+        "I": 0.1
+      },
+      "I": {
+        "i": 0.111,
+        "bII": 0.111,
+        "III": 0.111,
+        "iv": 0.111,
+        "v": 0.111,
+        "VI": 0.111,
+        "VII": 0.111,
+        "vii": 0.111,
+        "V": 0.111
+      }
+    },
+    "length_bars": [
+      4,
+      8
+    ],
+    "harmonic_rhythm_beats": {
+      "4": 0.45,
+      "2": 0.25,
+      "1": 0.15,
+      "8": 0.1,
+      "16": 0.05
+    },
+    "signature_moves": [
+      "i\u2013VI",
+      "VI\u2013i",
+      "VI\u2013iv",
+      "i\u2013III",
+      "III\u2013VI",
+      "iv\u2013i",
+      "v\u2013VI",
+      "VI\u2013VII\u2013i",
+      "VI\u2013bII\u2013iv (phrygian colour)"
+    ]
+  },
+  "chord_colors": {
+    "VI": {
+      "maj7": 0.298,
+      "add9": 0.21,
+      "maj9": 0.188,
+      "maj": 0.155,
+      "sus2": 0.094,
+      "5": 0.055
+    },
+    "VII": {
+      "maj": 0.404,
+      "add9": 0.193,
+      "5": 0.175,
+      "7sus4": 0.158,
+      "maj9": 0.035,
+      "sus4": 0.035
+    },
+    "i": {
+      "m": 0.351,
+      "m9": 0.19,
+      "madd9": 0.151,
+      "5": 0.137,
+      "m7": 0.137,
+      "sus4": 0.034
+    },
+    "vi": {
+      "m9": 0.6,
+      "m7b5": 0.2,
+      "m6": 0.2
+    },
+    "bII": {
+      "maj9": 0.471,
+      "sus2": 0.176,
+      "maj7": 0.176,
+      "maj": 0.118,
+      "sus4": 0.059
+    },
+    "iv": {
+      "m9": 0.41,
+      "m": 0.18,
+      "madd9": 0.12,
+      "m7": 0.12,
+      "5": 0.09,
+      "7sus4": 0.08
+    },
+    "v": {
+      "m7": 0.462,
+      "m": 0.215,
+      "5": 0.2,
+      "7sus4": 0.062,
+      "m9": 0.046,
+      "madd9": 0.015
+    },
+    "III": {
+      "maj9": 0.265,
+      "add9": 0.225,
+      "maj": 0.186,
+      "maj7": 0.167,
+      "5": 0.118,
+      "7": 0.039
+    },
+    "IV": {
+      "add9": 0.4,
+      "7": 0.2,
+      "6": 0.2,
+      "maj": 0.2
+    },
+    "vii": {
+      "m9": 0.55,
+      "m7": 0.25,
+      "m": 0.1,
+      "madd9": 0.05,
+      "dim": 0.05
+    },
+    "V": {
+      "maj": 0.5,
+      "aug": 0.3,
+      "add9": 0.1,
+      "7": 0.1
+    },
+    "I": {
+      "maj": 0.5,
+      "maj7": 0.25,
+      "maj9": 0.125,
+      "7": 0.125
+    }
+  },
+  "voicing": {
+    "notes": {
+      "4": 0.4,
+      "5": 0.45,
+      "6": 0.1,
+      "3": 0.05
+    },
+    "total_span_semitones": [
+      18,
+      36
+    ],
+    "bass_register_midi": [
+      33,
+      48
+    ],
+    "top_register_midi": [
+      62,
+      76
+    ],
+    "bass_to_next_gap_semitones": 12,
+    "octave_doubled_bass_prob": 0.5,
+    "top_note_motion_pref": {
+      "0": 0.3,
+      "1": 0.17,
+      "2": 0.37,
+      "3": 0.1,
+      "4+": 0.06
+    },
+    "keep_common_tones": true,
+    "spread": {
+      "note": "deadmau5-style wide voicings (Aug 2024+). Spread knob 0=tight cluster, 1=full wide.",
+      "tight": {
+        "notes": {
+          "4": 0.4,
+          "5": 0.45,
+          "6": 0.1,
+          "3": 0.05
+        },
+        "upper_gap_semitones": [
+          1,
+          5
+        ],
+        "max_span": 36
+      },
+      "wide": {
+        "notes": {
+          "3": 0.45,
+          "4": 0.55
+        },
+        "upper_gap_semitones": [
+          10,
+          17
+        ],
+        "max_span": 52
+      }
+    }
+  },
+  "arp": {
+    "rate_weights": {
+      "1/16": 0.78,
+      "1/8": 0.09,
+      "1/8T": 0.06,
+      "dotted 1/8": 0.04,
+      "1/4": 0.03
+    },
+    "octave_span": 2,
+    "contour": "mixed up/down zigzag, rarely straight down",
+    "source": "chord tones + add9, follows the progression bar by bar"
+  },
+  "melody": {
+    "strong_beat_chord_tone_prob": 0.83,
+    "interval_weights": {
+      "0": 0.27,
+      "\u00b12": 0.17,
+      "\u00b15": 0.14,
+      "\u00b13": 0.1,
+      "\u00b17": 0.09,
+      "\u00b11": 0.07,
+      "\u00b14": 0.03,
+      "octave+": 0.13
+    },
+    "durations_beats": {
+      "0.5": 0.42,
+      "0.75": 0.24,
+      "0.25": 0.22,
+      "1.0": 0.05,
+      "longer": 0.07
+    },
+    "onset_grid": {
+      "on_beat": 0.5,
+      "off_8th": 0.39,
+      "16ths": 0.11
+    },
+    "note": "dotted-8th (0.75) rhythms are a signature; repeated notes and 4ths are common."
+  },
+  "humanize": {
+    "velocity_default": "flat (81/107 reference files have fixed velocity) \u2014 offer as optional"
+  }
+}
